@@ -26,25 +26,32 @@ This program is distributed in the hope that it will be useful, but WITHOUT ANY 
 
 ## Available Network Adversaries
 
-The Baseball Adversary due to [5]
+### The Baseball Adversary due to [5]
+
 ![Baseball scenario](http://disco.cs.uni-kl.de/discofiles/projects/AQTmodel/adversaries/Classical_Baseball_adversary.png)
 
-The A+ Instability Minor from [2]
+### The A+ Instability Minor from [2]
+
 ![APlusMinor adversary](http://disco.cs.uni-kl.de/discofiles/projects/AQTmodel/adversaries/APlusMinor_adversary.png)
 
-The adversary by Diaz et al. [8]
+### The adversary by Diaz et al. [8]
+
 ![Diaz adversary](http://disco.cs.uni-kl.de/discofiles/projects/AQTmodel/adversaries/Diaz_adversary.png)
 
-The gadget chain adversary due to Lotker et al. [7]
+### The gadget chain adversary due to Lotker et al. [7]
+
 ![Lotker 20gadgets adversary](http://disco.cs.uni-kl.de/discofiles/projects/AQTmodel/adversaries/Lotker_20gadgets_adversary.png)
 
-The new Interlocked Baseball Adversary proposed in [4]. The internal name (in the simulator called CE3).
+### The new Interlocked Baseball Adversary proposed in [4]. The internal name (in the simulator called CE3).
+
 ![CE3 interlocked baseball adversary](http://disco.cs.uni-kl.de/discofiles/projects/AQTmodel/adversaries/CE3_interlocked_baseball_adversary.png)
 
-The new Reactive Adversary proposed in [4]. The internal name (in the simulator called CE7).#
+### The new Reactive Adversary proposed in [4]. The internal name (in the simulator called CE7).
+
 ![CE71 reactive adversary](http://disco.cs.uni-kl.de/discofiles/projects/AQTmodel/adversaries/CE71_reactive_adversary.png)
 
-Further drafts on possible extensions like this one, which bears the internal name CE75.
+### Further drafts on possible extensions like this one, which bears the internal name CE75.
+
 ![CE75 network adversary](http://disco.cs.uni-kl.de/discofiles/projects/AQTmodel/adversaries/CE75_network_adversary.png)
 
 ## Source Code Overview
